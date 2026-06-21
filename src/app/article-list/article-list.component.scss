@@ -1,0 +1,136 @@
+/* --- Mise en page globale --- */
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 15px;
+  box-sizing: border-box;
+}
+
+/* --- Header --- */
+.page-header {
+  padding: 30px 0;
+}
+
+.page-header .brand h1 {
+  margin: 0;
+  font-size: 1.8rem;
+  color: #1e293b; 
+}
+
+.page-header .brand h1 span {
+  color: #64748b;
+  font-weight: 300;
+}
+
+.page-header .brand p {
+  margin: 5px 0 0;
+  color: #94a3b8;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+}
+
+/* --- Card & Wrapper Mobile --- */
+.table-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  width: 100%;
+}
+
+.table-responsive-wrapper {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+/* --- Toolbar (Filtres) --- */
+.table-toolbar {
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+}
+
+.table-toolbar .filter-group {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.table-toolbar .search-wrapper {
+  position: relative;
+  flex: 2;
+  min-width: 200px;
+}
+
+.table-toolbar .search-wrapper input {
+  width: 100%;
+  padding: 10px 10px 10px 35px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+.table-toolbar .select-wrapper {
+  flex: 1;
+  min-width: 150px;
+}
+
+.table-toolbar .select-wrapper select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  background: #f8fafc;
+  box-sizing: border-box;
+}
+
+/* --- Tableau --- */
+.modern-table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; 
+}
+
+.modern-table th {
+  background: #f8fafc;
+  padding: 12px 15px;
+  text-align: left;
+  font-size: 0.7rem;
+  color: #000000; /* Titres de colonnes en noir foncé */
+  text-transform: uppercase;
+  font-weight: 800; /* Plus gras pour la lisibilité */
+}
+
+.modern-table td {
+  padding: 15px;
+  border-bottom: 1px solid #f1f5f9;
+  font-size: 0.9rem;
+  color: #000000; /* Données des colonnes en noir foncé */
+  font-weight: 600; /* Texte bien visible */
+}
+
+/* --- Styles spécifiques --- */
+.badge-code {
+  background: #e0f2fe;
+  color: #000000; /* Code en noir foncé */
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-weight: bold;
+}
+
+.price {
+  font-weight: 800;
+  color: #000000; /* Prix en noir foncé */
+}
+
+.text-right {
+  text-align: right;
+}
+
+.btn-link {
+  color: #000000; /* Boutons/Liens en noir foncé */
+  text-decoration: underline;
+  font-weight: 600;
+}

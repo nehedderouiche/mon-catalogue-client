@@ -1,0 +1,56 @@
+<div class="container">
+  <header class="page-header">
+    <div class="brand">
+      <h1>Lilot <span>Distribution</span></h1>
+      <p>Catalogue Officiel des Produits</p>
+    </div>
+  </header>
+
+  <div class="table-card">
+    <div class="table-toolbar">
+      <div class="filter-group">
+        <!-- Recherche textuelle -->
+        <div class="search-wrapper">
+          <span class="search-icon">🔍</span>
+          <input type="text" [(ngModel)]="recherche" (input)="filtrer()" placeholder="Référence ou désignation...">
+        </div>
+
+        <!-- Filtre par Type -->
+        <div class="select-wrapper">
+          <select [(ngModel)]="typeSelectionne" (change)="filtrer()">
+            <option value="">Tous les types</option>
+            @for (t of types; track t) {
+              <option [value]="t">{{ t }}</option>
+            }
+          </select>
+        </div>
+      </div>
+    </div>
+
+    <!-- Wrapper crucial pour le défilement sur téléphone -->
+    <div class="table-responsive-wrapper">
+      <table class="modern-table">
+        <thead>
+          <tr>
+            <th>RÉFÉRENCE</th>
+            <th>DÉSIGNATION ARTICLE</th>
+            <th class="text-right">PRIX UNITAIRE</th>
+            <th class="text-right">ACTIONS</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (art of filteredArticles; track art._id) {
+            <tr class="table-row">
+              <td><span class="badge-code">{{ art.code }}</span></td>
+              <td class="item-name">{{ art.nom }}</td>
+              <td class="text-right price">{{ art.prix | number:'1.3-3' }} <small>DT</small></td>
+              <td class="text-right">
+                <a [routerLink]="['/article', art._id]" class="btn-link">Détails</a>
+              </td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    </div>
+  </div>
+</div>

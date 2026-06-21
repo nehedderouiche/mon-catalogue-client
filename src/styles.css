@@ -1,0 +1,126 @@
+/* Palette Moderne */
+:root {
+  --primary: #1e40af;       /* Bleu Indigo Profond */
+  --primary-light: #eff6ff; /* Bleu Très Clair */
+  --accent: #3b82f6;        /* Bleu Éclatant */
+  --text-main: #1f2937;     /* Gris Ardoise */
+  --text-muted: #6b7280;    /* Gris Soft */
+  --bg-page: #f8fafc;       /* Blanc Cassé / Bleuâtre */
+  --white: #ffffff;
+  --shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+}
+
+/* Reset & Base */
+html, body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-page);
+  color: var(--text-main);
+}
+
+/* Container Flexible */
+.container {
+  width: 95%;           /* Utilise 95% de la largeur sur mobile */
+  max-width: 1100px;    /* Limite à 1100px sur PC */
+  margin: 0 auto;
+  padding: 10px 0;      /* Espace en haut et en bas */
+}
+
+/* La Carte Blanche (Catalogue) */
+.catalogue-card {
+  background-color: var(--white);
+  border-radius: 12px;
+  box-shadow: var(--shadow);
+  padding: 20px;
+  width: 100%;
+  box-sizing: border-box; /* Inclus le padding dans la largeur */
+  margin-top: 10px;
+}
+
+/* Titres */
+h1 {
+  color: var(--primary);
+  font-size: 1.8rem;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  color: var(--text-muted);
+  font-size: 1rem;
+  margin-bottom: 20px;
+}
+
+/* Zone de Recherche et Filtres */
+.search-section {
+  display: flex;
+  flex-direction: column; /* Colonne sur mobile */
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+input, select {
+  padding: 12px;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  font-size: 1rem;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+/* --- LE SECRET POUR LE TABLEAU SUR MOBILE --- */
+.table-wrapper {
+  width: 100%;
+  overflow-x: auto; /* Permet de glisser le doigt horizontalement */
+  -webkit-overflow-scrolling: touch;
+  border-radius: 8px;
+  border: 1px solid #f3f4f6;
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px; /* Force une largeur min pour que les colonnes respirent */
+}
+
+th {
+  background-color: #f9fafb;
+  color: var(--text-muted);
+  text-transform: uppercase;
+  font-size: 0.75rem;
+  text-align: left;
+  padding: 12px;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+td {
+  padding: 12px;
+  border-bottom: 1px solid #f3f4f6;
+  font-size: 0.95rem;
+}
+
+.prix {
+  font-weight: bold;
+  color: var(--primary);
+  white-space: nowrap; /* Empêche le prix de revenir à la ligne */
+}
+
+/* Ajustements pour les écrans PC (Tablette et +) */
+@media (min-width: 768px) {
+  .container {
+    padding: 20px;
+  }
+  
+  .search-section {
+    flex-direction: row; /* Aligne recherche et filtre sur une ligne */
+  }
+  
+  .search-section input {
+    flex: 2;
+  }
+  
+  .search-section select {
+    flex: 1;
+  }
+}

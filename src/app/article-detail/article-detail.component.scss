@@ -1,0 +1,137 @@
+/* --- Mise en page de base --- */
+.detail-wrapper { 
+  padding: 20px; 
+  max-width: 1200px; 
+  margin: 0 auto; 
+}
+
+.btn-back {
+  background: none; border: none; color: #64748b;
+  cursor: pointer; font-size: 1rem; margin-bottom: 20px;
+  font-weight: 500;
+}
+
+.product-sheet {
+  display: grid; 
+  grid-template-columns: 1fr 1fr; /* 2 colonnes sur PC */
+  gap: 40px; 
+  background: #ffffff; 
+  padding: 40px;
+  border-radius: 16px; 
+  box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1);
+}
+
+/* --- Image --- */
+.main-image-container {
+  background: #f8fafc; 
+  border-radius: 12px;
+  display: flex; 
+  align-items: center; 
+  justify-content: center;
+  min-height: 400px;
+}
+
+.main-image-container img { 
+  max-width: 100%; 
+  height: auto; 
+  border-radius: 8px; 
+}
+
+/* --- Détails --- */
+.product-details {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.product-details .breadcrumb { 
+  text-transform: uppercase; 
+  color: #3b82f6; 
+  font-weight: 700; 
+  font-size: 0.85rem; 
+  margin-bottom: 10px;
+}
+
+.product-details h1 { 
+  font-size: 2.2rem; 
+  margin: 0 0 10px 0; 
+  color: #1e293b; 
+  line-height: 1.2;
+}
+
+.product-details .sku { 
+  color: #64748b; 
+  margin-bottom: 20px;
+}
+
+/* --- Section Prix (Le point bloquant) --- */
+.price-section {
+  margin: 20px 0; 
+  padding: 20px; 
+  background: #eff6ff;
+  border-radius: 12px; 
+  border-left: 5px solid #3b82f6;
+}
+
+.price-section .amount { 
+  font-size: 2.8rem; 
+  font-weight: 800; 
+  color: #1e3a8a; 
+}
+
+.price-section .currency { 
+  font-size: 1.1rem; 
+  margin-left: 8px; 
+  color: #1e3a8a; 
+  font-weight: 600;
+}
+
+/* --- Bouton --- */
+.btn-primary {
+  background: #1e3a8a; 
+  color: white; 
+  border: none;
+  padding: 15px 30px; 
+  border-radius: 8px; 
+  font-weight: 600;
+  cursor: pointer;
+  width: 100%;
+  font-size: 1rem;
+}
+
+.stock-info {
+  color: #10b981;
+  font-weight: 600;
+  margin-bottom: 15px;
+  font-size: 0.9rem;
+}
+
+/* --- ADAPTATION MOBILE (Pour voir le prix) --- */
+@media (max-width: 768px) {
+  .product-sheet { 
+    grid-template-columns: 1fr; /* 1 colonne sur téléphone */
+    padding: 20px; 
+    gap: 20px;
+  }
+  
+  .main-image-container { 
+    min-height: 200px; /* Image plus petite sur tel */
+  }
+
+  .product-details h1 { 
+    font-size: 1.6rem; 
+  }
+
+  .price-section {
+    margin: 15px 0;
+    padding: 15px;
+  }
+
+  .price-section .amount { 
+    font-size: 2.1rem; /* Prix plus petit pour tenir sur une ligne */
+  }
+  
+  .detail-wrapper {
+    padding: 10px;
+  }
+}
