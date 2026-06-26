@@ -7,7 +7,8 @@ import { Observable } from 'rxjs';
 })
 export class ArticleService {
 
-private apiUrl = 'https://votre-backend-render.onrender.com/api/articles';
+
+private apiUrl = 'https://mon-backend-catalogue.onrender.com/api/articles';
   constructor(private http: HttpClient) { }
 
   getArticles(): Observable<any[]> {
